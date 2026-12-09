@@ -1,2 +1,8 @@
-pygame==2.6.1
-Pillow==11.3.0
+# pygame-ce is the maintained "pygame community edition".
+# It installs and imports as plain `pygame`, so the game code is unchanged.
+# Wheels are available for new Python versions (3.13, 3.14), which avoids
+# pip trying to compile from source on Windows.
+pygame-ce>=2.5.2
+
+# Only needed to regenerate the art and sound (make_assets.py).
+Pillow>=10.0
