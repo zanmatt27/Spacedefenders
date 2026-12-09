@@ -1,0 +1,17 @@
+test_assets_are_present_and_correctly_sized (test_game.GameTest.test_assets_are_present_and_correctly_sized) ... ok
+test_autopilot_plays_for_twenty_seconds (test_game.GameTest.test_autopilot_plays_for_twenty_seconds) ... ok
+test_bullet_kills_raider_and_scores (test_game.GameTest.test_bullet_kills_raider_and_scores) ... ok
+test_clearing_a_wave_starts_the_next_one (test_game.GameTest.test_clearing_a_wave_starts_the_next_one) ... ok
+test_five_kills_drop_a_streak_prize (test_game.GameTest.test_five_kills_drop_a_streak_prize) ... ok
+test_hit_costs_a_life_and_then_grants_invulnerability (test_game.GameTest.test_hit_costs_a_life_and_then_grants_invulnerability) ... ok
+test_new_game_has_three_lives_and_a_wave_running (test_game.GameTest.test_new_game_has_three_lives_and_a_wave_running) ... ok
+test_running_out_of_lives_ends_the_game (test_game.GameTest.test_running_out_of_lives_ends_the_game) ... ok
+test_shooting (test_game.GameTest.test_shooting) ... ok
+test_touching_a_prize_turns_on_the_shield (test_game.GameTest.test_touching_a_prize_turns_on_the_shield) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.264s
+
+OK
+pygame 2.6.1 (SDL 2.28.4, Python 3.11.2)
+Hello from the pygame community. https://www.pygame.org/contribute.html
