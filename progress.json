@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "credits": 1609,
+  "xp": 1670,
+  "levels": {
+    "1": {
+      "stars": 2,
+      "best": 125,
+      "cleared": true
+    },
+    "2": {
+      "stars": 3,
+      "best": 230,
+      "cleared": true
+    },
+    "3": {
+      "stars": 3,
+      "best": 285,
+      "cleared": true
+    },
+    "4": {
+      "stars": 3,
+      "best": 620,
+      "cleared": true
+    },
+    "5": {
+      "stars": 2,
+      "best": 650,
+      "cleared": true
+    }
+  },
+  "upgrades": {
+    "hull": 2,
+    "rate": 0,
+    "damage": 0,
+    "wingmen": 0,
+    "shield": 0
+  },
+  "claimed": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "drone": "gunner",
+  "paint": "#FFC94A"
+}

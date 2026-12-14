@@ -1,3 +1,28 @@
+test_boss_spawns_on_the_last_wave_of_a_boss_mission (test_game.BossAndTimeTest.test_boss_spawns_on_the_last_wave_of_a_boss_mission) ... ok
+test_boss_takes_damage_and_winning_pays_out (test_game.BossAndTimeTest.test_boss_takes_damage_and_winning_pays_out) ... ok
+test_drone_and_paint_screens_draw (test_game.BossAndTimeTest.test_drone_and_paint_screens_draw) ... ok
+test_every_mission_starts_with_a_one_minute_clock (test_game.BossAndTimeTest.test_every_mission_starts_with_a_one_minute_clock) ... ok
+test_map_shows_all_twenty_missions (test_game.BossAndTimeTest.test_map_shows_all_twenty_missions) ... ok
+test_running_out_of_time_ends_the_mission (test_game.BossAndTimeTest.test_running_out_of_time_ends_the_mission) ... ok
+test_a_starless_clear_still_unlocks_the_next_mission (test_game.CampaignTest.test_a_starless_clear_still_unlocks_the_next_mission) ... ok
+test_awarded_stars_are_the_best_you_have_done (test_game.CampaignTest.test_awarded_stars_are_the_best_you_have_done) ... ok
+test_battle_pass_tiers_pay_out_only_once (test_game.CampaignTest.test_battle_pass_tiers_pay_out_only_once) ... ok
+test_clearing_a_level_awards_progress_and_unlocks_the_next (test_game.CampaignTest.test_clearing_a_level_awards_progress_and_unlocks_the_next) ... ok
+test_clearing_the_last_wave_wins_the_level (test_game.CampaignTest.test_clearing_the_last_wave_wins_the_level) ... ok
+test_enemies_are_tougher_later_in_the_campaign (test_game.CampaignTest.test_enemies_are_tougher_later_in_the_campaign) ... ok
+test_every_screen_draws_without_errors (test_game.CampaignTest.test_every_screen_draws_without_errors) ... ok
+test_fullscreen_scales_the_fixed_canvas (test_game.CampaignTest.test_fullscreen_scales_the_fixed_canvas) ... ok
+test_hangar_upgrades_change_the_ship (test_game.CampaignTest.test_hangar_upgrades_change_the_ship) ... ok
+test_hangar_upgrades_cost_credits_and_cap_out (test_game.CampaignTest.test_hangar_upgrades_cost_credits_and_cap_out) ... ok
+test_map_only_moves_to_unlocked_levels (test_game.CampaignTest.test_map_only_moves_to_unlocked_levels) ... ok
+test_mission_complete_shows_the_reward_card_then_next_mission (test_game.CampaignTest.test_mission_complete_shows_the_reward_card_then_next_mission) ... ok
+test_music_folder_playlist_replaces_the_generated_track (test_game.CampaignTest.test_music_folder_playlist_replaces_the_generated_track) ... ok
+test_twenty_missions_with_reachable_star_targets (test_game.CampaignTest.test_twenty_missions_with_reachable_star_targets) ... ok
+test_back_returns_to_the_level_map (test_game.ControllerTest.test_back_returns_to_the_level_map) ... ok
+test_small_stick_wobble_is_ignored_and_the_dpad_works (test_game.ControllerTest.test_small_stick_wobble_is_ignored_and_the_dpad_works) ... ok
+test_start_pauses_and_confirm_launches (test_game.ControllerTest.test_start_pauses_and_confirm_launches) ... ok
+test_stick_moves_the_ship_and_a_fires (test_game.ControllerTest.test_stick_moves_the_ship_and_a_fires) ... ok
+test_triggers_and_bumper_fire (test_game.ControllerTest.test_triggers_and_bumper_fire) ... ok
 test_assets_are_present_and_correctly_sized (test_game.GameTest.test_assets_are_present_and_correctly_sized) ... ok
 test_autopilot_plays_for_twenty_seconds (test_game.GameTest.test_autopilot_plays_for_twenty_seconds) ... ok
 test_bullet_kills_raider_and_scores (test_game.GameTest.test_bullet_kills_raider_and_scores) ... ok
@@ -8,10 +33,37 @@ test_new_game_has_three_lives_and_a_wave_running (test_game.GameTest.test_new_ga
 test_running_out_of_lives_ends_the_game (test_game.GameTest.test_running_out_of_lives_ends_the_game) ... ok
 test_shooting (test_game.GameTest.test_shooting) ... ok
 test_touching_a_prize_turns_on_the_shield (test_game.GameTest.test_touching_a_prize_turns_on_the_shield) ... ok
+test_back_from_battle_pass_returns_to_where_it_opened (test_game.MenuNavigationTest.test_back_from_battle_pass_returns_to_where_it_opened) ... ok
+test_every_title_screen_leaves_with_escape (test_game.MenuNavigationTest.test_every_title_screen_leaves_with_escape) ... ok
+test_hangar_leaves_after_visiting_the_drone_bay (test_game.MenuNavigationTest.test_hangar_leaves_after_visiting_the_drone_bay) ... ok
+test_hangar_leaves_after_visiting_the_paint_shop (test_game.MenuNavigationTest.test_hangar_leaves_after_visiting_the_paint_shop) ... ok
+test_map_round_trip_through_hangar_and_paint (test_game.MenuNavigationTest.test_map_round_trip_through_hangar_and_paint) ... ok
+test_menu_stack_cannot_grow_forever (test_game.MenuNavigationTest.test_menu_stack_cannot_grow_forever) ... ok
+test_starting_a_mission_clears_the_menu_history (test_game.MenuNavigationTest.test_starting_a_mission_clears_the_menu_history) ... ok
+test_clicking_exit_quits (test_game.MenuTest.test_clicking_exit_quits) ... ok
+test_fullscreen_uses_the_monitors_own_resolution (test_game.MenuTest.test_fullscreen_uses_the_monitors_own_resolution) ... ok
+test_title_has_an_exit_button_that_quits (test_game.MenuTest.test_title_has_an_exit_button_that_quits) ... ok
+test_dropped_prizes_never_duplicate_an_active_upgrade (test_game.PowerUpTest.test_dropped_prizes_never_duplicate_an_active_upgrade) ... ok
+test_full_hull_repair_pays_points_instead (test_game.PowerUpTest.test_full_hull_repair_pays_points_instead) ... ok
+test_prizes_only_offer_what_you_can_use (test_game.PowerUpTest.test_prizes_only_offer_what_you_can_use) ... ok
+test_shield_lasts_until_a_hit_breaks_it (test_game.PowerUpTest.test_shield_lasts_until_a_hit_breaks_it) ... ok
+test_two_shields_hold_two_hits (test_game.PowerUpTest.test_two_shields_hold_two_hits) ... ok
+test_upgrades_survive_shield_breaks (test_game.PowerUpTest.test_upgrades_survive_shield_breaks) ... ok
+test_weapon_upgrades_never_expire_but_die_with_a_life (test_game.PowerUpTest.test_weapon_upgrades_never_expire_but_die_with_a_life) ... ok
+test_wingmen_are_permanent_for_the_run (test_game.PowerUpTest.test_wingmen_are_permanent_for_the_run) ... ok
+test_wingmen_follow_and_fire (test_game.PowerUpTest.test_wingmen_follow_and_fire) ... ok
+test_controller_button_also_closes_the_popup (test_game.RewardTest.test_controller_button_also_closes_the_popup) ... ok
+test_drag_and_drop_sets_a_custom_photo (test_game.RewardTest.test_drag_and_drop_sets_a_custom_photo) ... ok
+test_placeholder_photo_and_card_are_ready (test_game.RewardTest.test_placeholder_photo_and_card_are_ready) ... ok
+test_reward_pops_up_after_a_run_and_any_key_closes_it (test_game.RewardTest.test_reward_pops_up_after_a_run_and_any_key_closes_it) ... ok
+test_drone_models_fight_differently (test_game.ShipChoiceTest.test_drone_models_fight_differently) ... ok
+test_equipped_drone_is_used_by_new_wingmen (test_game.ShipChoiceTest.test_equipped_drone_is_used_by_new_wingmen) ... ok
+test_paint_screen_has_a_wheel_and_a_brightness_slider (test_game.ShipChoiceTest.test_paint_screen_has_a_wheel_and_a_brightness_slider) ... ok
+test_paint_shop_repaints_the_ship_and_saves (test_game.ShipChoiceTest.test_paint_shop_repaints_the_ship_and_saves) ... ok
+test_tank_drone_shoots_down_enemy_bolts (test_game.ShipChoiceTest.test_tank_drone_shoots_down_enemy_bolts) ... ok
+test_typing_six_hex_digits_sets_the_colour (test_game.ShipChoiceTest.test_typing_six_hex_digits_sets_the_colour) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 1.264s
+Ran 64 tests in 9.959s
 
 OK
-pygame 2.6.1 (SDL 2.28.4, Python 3.11.2)
-Hello from the pygame community. https://www.pygame.org/contribute.html

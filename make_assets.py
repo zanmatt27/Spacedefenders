@@ -210,6 +210,46 @@ def interceptor():
     save(outlined(art, spread=4), "enemy_interceptor.png")
 
 
+def wingman_ship():
+    """Small friendly drone that flies beside the player and fires too."""
+    art = blank()
+    d = ImageDraw.Draw(art)
+    glow = blank()
+    gd = ImageDraw.Draw(glow)
+
+    dark = (16, 74, 96)
+    mid = (62, 196, 216)
+    light = (206, 252, 255)
+    pale = (255, 255, 255)
+
+    body = [(48, 6), (57, 34), (53, 80), (48, 92), (43, 80), (39, 34)]
+    poly(d, body, mid)
+    poly(d, [(48, 14), (54, 40), (51, 76), (48, 86), (45, 76),
+             (42, 40)], dark)
+    line(d, [(48, 16), (48, 82)], light, 2)
+
+    # stubby wings
+    poly(d, [(38, 40), (20, 58), (26, 72), (40, 66)], mid)
+    poly(d, [(58, 40), (76, 58), (70, 72), (56, 66)], mid)
+    line(d, [(20, 58), (26, 72)], light, 2)
+    line(d, [(76, 58), (70, 72)], light, 2)
+    poly(d, [(26, 72), (31, 74), (28, 82), (24, 78)], (34, 120, 140))
+    poly(d, [(70, 72), (65, 74), (68, 82), (72, 78)], (34, 120, 140))
+
+    # cockpit glow
+    ellipse(gd, (39, 28, 57, 46), (120, 250, 255, 210))
+    ellipse(d, (42, 31, 54, 43), (198, 255, 255))
+    ellipse(d, (45, 34, 51, 40), pale)
+
+    # engine
+    ellipse(gd, (43, 80, 53, 96), (120, 245, 225, 190))
+    ellipse(d, (45, 84, 51, 93), (196, 255, 244))
+
+    art = shrink(art)
+    art = Image.alpha_composite(glow_layer(glow, 9), art)
+    save(outlined(art, spread=4), "wingman_ship.png")
+
+
 def juggernaut():
     """Slow, armoured gunship - acid green."""
     art = blank()
@@ -374,11 +414,20 @@ def glyph_repair(d, cx, cy):
          (245, 255, 250))
 
 
+def glyph_wingman(d, cx, cy):
+    for side in (-1, 1):
+        x = cx + side * 12
+        poly(d, [(x, cy - 16), (x + 8, cy + 6), (x + 3, cy + 4),
+                 (x, cy + 14), (x - 3, cy + 4), (x - 8, cy + 6)],
+             (240, 255, 255))
+
+
 def prizes():
     specs = [
         ("prize_shield.png", (64, 150, 255), (24, 66, 150), glyph_shield),
         ("prize_triple.png", (255, 146, 52), (146, 62, 20), glyph_triple),
         ("prize_rapid.png", (255, 206, 66), (146, 98, 16), glyph_rapid),
+        ("prize_wingman.png", (96, 236, 214), (18, 104, 96), glyph_wingman),
         ("prize_repair.png", (78, 214, 128), (24, 102, 60), glyph_repair),
     ]
     for name, colour, dark, glyph in specs:
@@ -658,6 +707,7 @@ def main():
     raider()
     interceptor()
     juggernaut()
+    wingman_ship()
     player_bolt()
     enemy_bolt()
     prizes()

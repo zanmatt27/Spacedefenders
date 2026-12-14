@@ -1,0 +1,123 @@
+{
+  "version": 3,
+  "credits": 5256,
+  "xp": 2233,
+  "levels": {
+    "1": {
+      "stars": 1,
+      "best": 105,
+      "cleared": true
+    },
+    "2": {
+      "stars": 2,
+      "best": 140,
+      "cleared": true
+    },
+    "3": {
+      "stars": 2,
+      "best": 225,
+      "cleared": true
+    },
+    "4": {
+      "stars": 1,
+      "best": 225,
+      "cleared": true
+    },
+    "5": {
+      "stars": 2,
+      "best": 640,
+      "cleared": true
+    },
+    "6": {
+      "stars": 2,
+      "best": 210,
+      "cleared": true
+    },
+    "7": {
+      "stars": 1,
+      "best": 205,
+      "cleared": true
+    },
+    "8": {
+      "stars": 1,
+      "best": 190,
+      "cleared": true
+    },
+    "9": {
+      "stars": 1,
+      "best": 290,
+      "cleared": true
+    },
+    "10": {
+      "stars": 2,
+      "best": 950,
+      "cleared": true
+    },
+    "11": {
+      "stars": 2,
+      "best": 340,
+      "cleared": true
+    },
+    "12": {
+      "stars": 1,
+      "best": 260,
+      "cleared": true
+    },
+    "13": {
+      "stars": 1,
+      "best": 290,
+      "cleared": true
+    },
+    "14": {
+      "stars": 2,
+      "best": 585,
+      "cleared": true
+    },
+    "15": {
+      "stars": 1,
+      "best": 1165,
+      "cleared": true
+    },
+    "16": {
+      "stars": 2,
+      "best": 420,
+      "cleared": true
+    },
+    "17": {
+      "stars": 1,
+      "best": 390,
+      "cleared": true
+    },
+    "18": {
+      "stars": 1,
+      "best": 460,
+      "cleared": true
+    },
+    "19": {
+      "stars": 1,
+      "best": 380,
+      "cleared": true
+    },
+    "20": {
+      "stars": 2,
+      "best": 1530,
+      "cleared": true
+    }
+  },
+  "upgrades": {
+    "hull": 2,
+    "rate": 3,
+    "damage": 2,
+    "wingmen": 2,
+    "shield": 2
+  },
+  "claimed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "drone": "swift",
+  "paint": "#3FA9FF"
+}
